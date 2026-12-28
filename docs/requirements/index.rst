@@ -12,7 +12,12 @@ Level-2 formal hardware requirements (``hw_req`` / ``HW_REQ__``) owned by
 
    control_cabinet
    main_switch
+   circuit_breaker
    power_supply
+   power_socket
+   metering_pump
+   peristaltic_pump
+   ventilation_fan
 
 All Hardware Requirements
 =========================

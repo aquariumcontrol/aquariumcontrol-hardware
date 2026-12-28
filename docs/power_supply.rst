@@ -35,7 +35,7 @@ Cabinet Integration
 ===================
 
 Mounted on the bottom-right DIN rail of the :doc:`control_cabinet`, downstream
-of the :doc:`main_switch` and main circuit breaker. Its protective earth
+of the :doc:`main_switch` and :doc:`circuit_breaker`. Its protective earth
 terminal (PE) is bonded to the cabinet protective earth busbar, and its
 12 V DC output terminals (``+V`` / ``-V``) supply:
 

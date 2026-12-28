@@ -15,10 +15,10 @@ Included Components
 * Relay actuation unit (:doc:`arduino_relay_actuation` / :need:`HW_COMP__controllino`)
 * Power supply 12 V DC (:doc:`power_supply` / :need:`HW_COMP__power_supply_12v`)
 * Fuses
-* Circuit breaker
+* Circuit breaker (:doc:`circuit_breaker` / :need:`HW_COMP__circuit_breaker`)
 * Main switch (:doc:`main_switch` / :need:`HW_COMP__main_switch`)
 * External transient overvoltage protection relays for 230 V AC pumps and skimmer
-* DIN-rail 230 V AC power sockets and DIN rail mount terminals
+* DIN-rail 230 V AC power sockets (:doc:`power_socket` / :need:`HW_COMP__power_socket`) and DIN rail mount terminals
 
 Assembled Cabinet
 -----------------

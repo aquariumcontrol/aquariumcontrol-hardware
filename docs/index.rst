@@ -13,10 +13,14 @@ schematics, and assembly photographs maintained in ``aquariumcontrol-hardware``
    components
    control_cabinet
    main_switch
+   circuit_breaker
    power_supply
+   power_socket
    raspberry_pi
    arduino_relay_actuation
    water_level_sensor
    metering_pump
+   peristaltic_pump
+   ventilation_fan
    requirements/index
    verification

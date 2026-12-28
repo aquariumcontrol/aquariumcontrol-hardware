@@ -10,7 +10,17 @@ disconnection of the 230 V AC mains supply entering the :doc:`control_cabinet`.
    The selected Eaton ``IS-16/2`` (Catalog No. ``276255``) is a **manual main
    load disconnector switch**, not an automatic overcurrent circuit breaker.
    Automatic mains current limitation is provided separately by the downstream
-   main circuit breaker (:need:`HW_REQ__cabinet__mains_current_limit`).
+   :doc:`circuit_breaker` (:need:`HW_COMP__circuit_breaker`,
+   :need:`HW_REQ__cabinet__mains_current_limit`).
+
+.. figure:: images/Main_switch.png
+   :alt: Eaton IS-16/2 (Catalog No. 276255) 2-pole 16 A DIN-rail main load disconnector switch
+   :width: 60%
+   :align: center
+
+   Eaton ``IS-16/2`` (Catalog No. ``276255``) 2-pole 16 A DIN-rail main load
+   disconnector showing the mechanically coupled toggle lever, contact-position
+   indicators, and ``1–2`` / ``3–4`` switching schematic.
 
 Selected Part & Supplier Specification
 ======================================

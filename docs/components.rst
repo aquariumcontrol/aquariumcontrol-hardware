@@ -13,7 +13,7 @@ sensors, and actuators documented in ``aquariumcontrol-hardware``.
    :safety: electrical
    :security: NO
    :belongs_to: FEAT__control_cabinet_hardware
-   :consists_of: HW_COMP__main_switch, HW_COMP__power_supply_12v, HW_COMP__raspberry_pi, HW_COMP__controllino
+   :consists_of: HW_COMP__main_switch, HW_COMP__circuit_breaker, HW_COMP__power_supply_12v, HW_COMP__power_socket, HW_COMP__raspberry_pi, HW_COMP__controllino
    :version: 1
 
    DIN-rail electrical control cabinet housing the Raspberry Pi, CONTROLLINO MEGA
@@ -35,6 +35,21 @@ sensors, and actuators documented in ``aquariumcontrol-hardware``.
    No. ``276255``, 240/415 V AC, 16 A) providing all-pole isolation of the
    control cabinet's 230 V AC mains supply (:doc:`main_switch`).
 
+.. hw_comp:: Main Circuit Breaker
+   :id: HW_COMP__circuit_breaker
+   :repo: aquariumcontrol-hardware
+   :category: power
+   :status: valid
+   :safety: electrical
+   :security: NO
+   :belongs_to: FEAT__control_cabinet_hardware, HW_COMP__control_cabinet
+   :version: 1
+
+   DIN-rail miniature circuit breaker (EFAPEL ``55116 1BP``, 16 A
+   B-characteristic, 1-pole + N) providing automatic overcurrent and
+   short-circuit protection for the control cabinet's 230 V AC mains supply
+   (:doc:`circuit_breaker`).
+
 .. hw_comp:: 12 V DC Power Supply
    :id: HW_COMP__power_supply_12v
    :repo: aquariumcontrol-hardware
@@ -49,6 +64,20 @@ sensors, and actuators documented in ``aquariumcontrol-hardware``.
    90–264 V AC input, 12 V DC / 10 A / 120 W output) supplying galvanically
    isolated 12 V DC power to the control cabinet controllers and low-voltage
    actuators (:doc:`power_supply`).
+
+.. hw_comp:: 230 V AC Power Socket
+   :id: HW_COMP__power_socket
+   :repo: aquariumcontrol-hardware
+   :category: power
+   :status: valid
+   :safety: electrical
+   :security: NO
+   :belongs_to: FEAT__control_cabinet_hardware, HW_COMP__control_cabinet
+   :version: 1
+
+   DIN-rail-mounted 230 V AC / 16 A control cabinet power socket (six units
+   installed; Reltech ``HYDES1D``) with ``L1``/``PE``/``N`` terminals and
+   integrated energized status LED (:doc:`power_socket`).
 
 .. hw_comp:: Raspberry Pi Main Control Unit
    :id: HW_COMP__raspberry_pi
@@ -111,6 +140,34 @@ sensors, and actuators documented in ``aquariumcontrol-hardware``.
    12 V DC transfer pump transporting fresh top-off water from the refill
    reservoir into the sump when actuated via the control cabinet
    (:doc:`metering_pump`).
+
+.. hw_comp:: Peristaltic Dosing Pump
+   :id: HW_COMP__peristaltic_pump
+   :repo: aquariumcontrol-hardware
+   :category: actuator
+   :status: valid
+   :safety: livestock
+   :security: NO
+   :belongs_to: FEAT__mineral_dosing
+   :version: 1
+
+   12 V DC positive-displacement peristaltic pump dispensing Balling mineral
+   solutions into the sump via individual fused control cabinet channels
+   (:doc:`peristaltic_pump`).
+
+.. hw_comp:: Ventilation Fan
+   :id: HW_COMP__ventilation_fan
+   :repo: aquariumcontrol-hardware
+   :category: actuator
+   :status: valid
+   :safety: livestock
+   :security: NO
+   :belongs_to: FEAT__thermal_control
+   :version: 1
+
+   12 V DC axial cooling fan (two units deployed as ventilation fans #1 and #2)
+   actuated via the control cabinet for evaporative cooling of the aquarium
+   water (:doc:`ventilation_fan`).
 
 Hardware Component Summary
 ==========================
