@@ -1,0 +1,47 @@
+# aquariumcontrol-hardware
+
+Physical hardware documentation, electrical schematics, and component assets for
+the **AquariumControl** saltwater aquarium automation system.
+
+## Repository Layout
+
+```text
+aquariumcontrol-hardware/
+├── schematics/
+│   └── control_cabinet.drawio          # Editable draw.io electrical schematic source
+└── docs/                               # Pure Sphinx-Needs RST docs (synced by aquariumcontrol-doc)
+    ├── index.rst                       # Hardware & System Design overview
+    ├── control_cabinet.rst             # Control cabinet layout, schematics, and requirements
+    ├── raspberry_pi.rst                # Main control unit, hardware interfaces & watchdog
+    ├── arduino_relay_actuation.rst     # CONTROLLINO MEGA relay actuator hardware & wiring
+    ├── water_level_sensor.rst          # Sump float switch hardware & electrical interface
+    ├── metering_pump.rst               # Fresh-water / dosing metering pump hardware
+    └── images/
+        ├── ControlCabinet.png          # Assembled control cabinet photograph
+        ├── control_cabinet_schematic.svg  # Exported SVG of schematics/control_cabinet.drawio
+        ├── WaterLevelSensorInOperation.png
+        └── Metering_Pump.png
+```
+
+## Editing Schematics
+
+1. Open `schematics/control_cabinet.drawio` in [draw.io](https://app.diagrams.net/)
+   (desktop app or browser).
+2. After editing, export the updated diagram as SVG to
+   `docs/images/control_cabinet_schematic.svg` so the central Sphinx
+   documentation renders the latest schematic.
+
+## Documentation Integration
+
+This repository contains pure reStructuredText sources under `docs/` without
+requiring a local Python or Sphinx installation. When building documentation in
+the sibling `../aquariumcontrol-doc` repository:
+
+```bash
+cd ../aquariumcontrol-doc
+make strict
+```
+
+`scripts/sync_components.py` automatically stages `aquariumcontrol-hardware/docs/`
+into `aquariumcontrol-doc/docs/_components/hardware/` and validates all
+cross-repository links.
