@@ -13,13 +13,27 @@ sensors, and actuators documented in ``aquariumcontrol-hardware``.
    :safety: electrical
    :security: NO
    :belongs_to: FEAT__control_cabinet_hardware
-   :consists_of: HW_COMP__raspberry_pi, HW_COMP__controllino
+   :consists_of: HW_COMP__main_switch, HW_COMP__raspberry_pi, HW_COMP__controllino
    :version: 1
 
    DIN-rail electrical control cabinet housing the Raspberry Pi, CONTROLLINO MEGA
    PLC, 12 V DC power supply, all-pole main switch, main circuit breaker,
    individual actuator fuses, transient overvoltage protection relays, 230 V AC
    power sockets, and DIN rail mount terminals (:doc:`control_cabinet`).
+
+.. hw_comp:: Main Switch (2-Pole Load Disconnector)
+   :id: HW_COMP__main_switch
+   :repo: aquariumcontrol-hardware
+   :category: power
+   :status: valid
+   :safety: electrical
+   :security: NO
+   :belongs_to: FEAT__control_cabinet_hardware, HW_COMP__control_cabinet
+   :version: 1
+
+   DIN-rail 2-pole manual load disconnector switch (Eaton ``IS-16/2``, Catalog
+   No. ``276255``, 240/415 V AC, 16 A) providing all-pole isolation of the
+   control cabinet's 230 V AC mains supply (:doc:`main_switch`).
 
 .. hw_comp:: Raspberry Pi Main Control Unit
    :id: HW_COMP__raspberry_pi

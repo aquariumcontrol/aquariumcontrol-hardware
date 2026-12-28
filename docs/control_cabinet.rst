@@ -16,7 +16,7 @@ Included Components
 * Power supply 12 V DC
 * Fuses
 * Circuit breaker
-* Main switch
+* Main switch (:doc:`main_switch` / :need:`HW_COMP__main_switch`)
 * External transient overvoltage protection relays for 230 V AC pumps and skimmer
 * DIN-rail 230 V AC power sockets and DIN rail mount terminals
 

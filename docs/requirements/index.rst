@@ -11,6 +11,7 @@ Level-2 formal hardware requirements (``hw_req`` / ``HW_REQ__``) owned by
    :maxdepth: 2
 
    control_cabinet
+   main_switch
 
 All Hardware Requirements
 =========================

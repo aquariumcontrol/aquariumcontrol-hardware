@@ -13,13 +13,15 @@ aquariumcontrol-hardware/
     ├── index.rst                       # Hardware Documentation overview
     ├── components.rst                  # Formal HW_COMP__* hardware component registry
     ├── control_cabinet.rst             # Control cabinet layout, photo, schematic & requirements table
+    ├── main_switch.rst                 # Main 2-pole load disconnector switch (Eaton IS-16/2)
     ├── raspberry_pi.rst                # Main control unit, hardware interfaces & watchdog
     ├── arduino_relay_actuation.rst     # CONTROLLINO MEGA relay actuator hardware & wiring
     ├── water_level_sensor.rst          # Sump float switch hardware & electrical interface
     ├── metering_pump.rst               # Fresh-water / dosing metering pump hardware
     ├── requirements/
     │   ├── index.rst                   # Hardware Requirements index
-    │   └── control_cabinet.rst         # Formal atomic HW_REQ__cabinet__* requirements
+    │   ├── control_cabinet.rst         # Formal atomic HW_REQ__cabinet__* requirements
+    │   └── main_switch.rst             # Formal HW_REQ__main_switch__* requirements (Eaton IS-16/2)
     ├── verification.rst                # Formal Assembly Verification Checklist (TC__hardware_assembly__*)
     └── images/
         ├── ControlCabinet.png          # Assembled control cabinet photograph
