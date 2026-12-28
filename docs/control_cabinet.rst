@@ -13,7 +13,7 @@ Included Components
 
 * Main control unit (:doc:`raspberry_pi` / :need:`HW_COMP__raspberry_pi`)
 * Relay actuation unit (:doc:`arduino_relay_actuation` / :need:`HW_COMP__controllino`)
-* Power supply 12 V DC
+* Power supply 12 V DC (:doc:`power_supply` / :need:`HW_COMP__power_supply_12v`)
 * Fuses
 * Circuit breaker
 * Main switch (:doc:`main_switch` / :need:`HW_COMP__main_switch`)

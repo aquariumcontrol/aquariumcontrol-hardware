@@ -12,6 +12,7 @@ Level-2 formal hardware requirements (``hw_req`` / ``HW_REQ__``) owned by
 
    control_cabinet
    main_switch
+   power_supply
 
 All Hardware Requirements
 =========================

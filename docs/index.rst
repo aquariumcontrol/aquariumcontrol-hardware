@@ -13,6 +13,7 @@ schematics, and assembly photographs maintained in ``aquariumcontrol-hardware``
    components
    control_cabinet
    main_switch
+   power_supply
    raspberry_pi
    arduino_relay_actuation
    water_level_sensor

@@ -13,7 +13,7 @@ sensors, and actuators documented in ``aquariumcontrol-hardware``.
    :safety: electrical
    :security: NO
    :belongs_to: FEAT__control_cabinet_hardware
-   :consists_of: HW_COMP__main_switch, HW_COMP__raspberry_pi, HW_COMP__controllino
+   :consists_of: HW_COMP__main_switch, HW_COMP__power_supply_12v, HW_COMP__raspberry_pi, HW_COMP__controllino
    :version: 1
 
    DIN-rail electrical control cabinet housing the Raspberry Pi, CONTROLLINO MEGA
@@ -34,6 +34,21 @@ sensors, and actuators documented in ``aquariumcontrol-hardware``.
    DIN-rail 2-pole manual load disconnector switch (Eaton ``IS-16/2``, Catalog
    No. ``276255``, 240/415 V AC, 16 A) providing all-pole isolation of the
    control cabinet's 230 V AC mains supply (:doc:`main_switch`).
+
+.. hw_comp:: 12 V DC Power Supply
+   :id: HW_COMP__power_supply_12v
+   :repo: aquariumcontrol-hardware
+   :category: power
+   :status: valid
+   :safety: electrical
+   :security: NO
+   :belongs_to: FEAT__control_cabinet_hardware, HW_COMP__control_cabinet
+   :version: 1
+
+   Industrial DIN-rail switched-mode power supply (Mean Well ``NDR-120-12``,
+   90–264 V AC input, 12 V DC / 10 A / 120 W output) supplying galvanically
+   isolated 12 V DC power to the control cabinet controllers and low-voltage
+   actuators (:doc:`power_supply`).
 
 .. hw_comp:: Raspberry Pi Main Control Unit
    :id: HW_COMP__raspberry_pi
