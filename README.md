@@ -10,12 +10,16 @@ aquariumcontrol-hardware/
 ├── schematics/
 │   └── control_cabinet.drawio          # Editable draw.io electrical schematic source
 └── docs/                               # Pure Sphinx-Needs RST docs (synced by aquariumcontrol-doc)
-    ├── index.rst                       # Hardware & System Design overview
-    ├── control_cabinet.rst             # Control cabinet layout, schematics, and requirements
+    ├── index.rst                       # Hardware Documentation overview
+    ├── components.rst                  # Formal HW_COMP__* hardware component registry
+    ├── control_cabinet.rst             # Control cabinet layout, photo, schematic & requirements table
     ├── raspberry_pi.rst                # Main control unit, hardware interfaces & watchdog
     ├── arduino_relay_actuation.rst     # CONTROLLINO MEGA relay actuator hardware & wiring
     ├── water_level_sensor.rst          # Sump float switch hardware & electrical interface
     ├── metering_pump.rst               # Fresh-water / dosing metering pump hardware
+    ├── requirements/
+    │   ├── index.rst                   # Hardware Requirements index
+    │   └── control_cabinet.rst         # Formal atomic HW_REQ__cabinet__* requirements
     └── images/
         ├── ControlCabinet.png          # Assembled control cabinet photograph
         ├── control_cabinet_schematic.svg  # Exported SVG of schematics/control_cabinet.drawio

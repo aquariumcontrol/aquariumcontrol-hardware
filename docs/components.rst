@@ -1,0 +1,92 @@
+===================
+Hardware Components
+===================
+
+Formal ``hw_comp`` (``HW_COMP__``) registry for physical assemblies, controllers,
+sensors, and actuators documented in ``aquariumcontrol-hardware``.
+
+.. hw_comp:: Control Cabinet Assembly
+   :id: HW_COMP__control_cabinet
+   :repo: aquariumcontrol-hardware
+   :category: enclosure
+   :status: valid
+   :safety: electrical
+   :security: NO
+   :belongs_to: FEAT__control_cabinet_hardware
+   :consists_of: HW_COMP__raspberry_pi, HW_COMP__controllino
+   :version: 1
+
+   DIN-rail electrical control cabinet housing the Raspberry Pi, CONTROLLINO MEGA
+   PLC, 12 V DC power supply, all-pole main switch, main circuit breaker,
+   individual actuator fuses, transient overvoltage protection relays, 230 V AC
+   power sockets, and DIN rail mount terminals (:doc:`control_cabinet`).
+
+.. hw_comp:: Raspberry Pi Main Control Unit
+   :id: HW_COMP__raspberry_pi
+   :repo: aquariumcontrol-hardware
+   :category: controller
+   :status: valid
+   :safety: livestock
+   :security: YES
+   :belongs_to: FEAT__system_infrastructure, HW_COMP__control_cabinet
+   :implements: INT__sensors_atlas_i2c, INT__sensors_ds18b20_1wire, INT__sensors_dht_gpio, INT__sensors_tank_level_gpio
+   :uses: INT__controllino_serial
+   :version: 1
+
+   Single-board computer hosting ``aquarium_control``, MariaDB, Apache/PHP REST
+   API, and the static web frontend, providing I2C, 1-Wire, GPIO, SPI, USB
+   serial, network, and ``bcm2835_wdt`` hardware watchdog interfaces
+   (:doc:`raspberry_pi`).
+
+.. hw_comp:: CONTROLLINO MEGA Relay Actuator PLC
+   :id: HW_COMP__controllino
+   :repo: aquariumcontrol-hardware
+   :category: actuator
+   :status: valid
+   :safety: livestock
+   :security: NO
+   :belongs_to: FEAT__relay_actuation, HW_COMP__control_cabinet
+   :implements: INT__controllino_serial
+   :version: 1
+
+   ATmega2560-based industrial DIN-rail PLC providing 16 internal relay outputs
+   (``R0``–``R15``) and 24 digital outputs (``D0``–``D23``) over USB serial for
+   switching 12 V DC and 230 V AC aquarium loads
+   (:doc:`arduino_relay_actuation`).
+
+.. hw_comp:: Sump Water Level Sensor (Float Switch)
+   :id: HW_COMP__water_level_sensor
+   :repo: aquariumcontrol-hardware
+   :category: sensor
+   :status: valid
+   :safety: property
+   :security: NO
+   :belongs_to: FEAT__water_refill
+   :implements: INT__sensors_tank_level_gpio
+   :version: 1
+
+   Two-wire marine-safe mechanical float switch mounted in the aquarium sump
+   and wired via cabinet DIN rail terminals to a pull-up Raspberry Pi GPIO
+   input (:doc:`water_level_sensor`).
+
+.. hw_comp:: Fresh Water Metering Pump
+   :id: HW_COMP__metering_pump
+   :repo: aquariumcontrol-hardware
+   :category: actuator
+   :status: valid
+   :safety: property
+   :security: NO
+   :belongs_to: FEAT__water_refill
+   :version: 1
+
+   12 V DC transfer pump transporting fresh top-off water from the refill
+   reservoir into the sump when actuated via the control cabinet
+   (:doc:`metering_pump`).
+
+Hardware Component Summary
+==========================
+
+.. needtable::
+   :types: hw_comp
+   :columns: id; title; category; safety; belongs_to
+   :style: table
