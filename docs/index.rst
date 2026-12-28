@@ -17,3 +17,4 @@ schematics, and assembly photographs maintained in ``aquariumcontrol-hardware``
    water_level_sensor
    metering_pump
    requirements/index
+   verification

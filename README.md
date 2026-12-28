@@ -20,6 +20,7 @@ aquariumcontrol-hardware/
     ├── requirements/
     │   ├── index.rst                   # Hardware Requirements index
     │   └── control_cabinet.rst         # Formal atomic HW_REQ__cabinet__* requirements
+    ├── verification.rst                # Formal Assembly Verification Checklist (TC__hardware_assembly__*)
     └── images/
         ├── ControlCabinet.png          # Assembled control cabinet photograph
         ├── control_cabinet_schematic.svg  # Exported SVG of schematics/control_cabinet.drawio

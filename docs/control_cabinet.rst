@@ -54,3 +54,6 @@ maintained in :doc:`requirements/control_cabinet`:
    :filter: type == 'hw_req' and 'HW_COMP__control_cabinet' in satisfied_by
    :columns: id; title; reqtype; safety; derived_from; mitigates
    :style: table
+
+For the step-by-step physical build and commissioning sign-off procedure, see
+:doc:`verification`.
