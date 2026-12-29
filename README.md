@@ -44,6 +44,7 @@ aquariumcontrol-hardware/
         ├── glass_tube_fuse.png         # 5x20 mm time-lag glass tube cartridge fuse photograph
         ├── power_supply.png            # Mean Well NDR-120-12 12 V DC power supply front panel
         ├── power_socket.png            # DIN-rail 230 V AC power socket with energized status LED
+        ├── Raspi_with_interface_board.png  # Raspberry Pi with mounted sensor interface board in cabinet
         ├── ventilation_fan.png         # 80x80x25 mm 12 V DC axial ventilation fan photograph
         ├── WaterLevelSensorInOperation.png
         └── Metering_Pump.png

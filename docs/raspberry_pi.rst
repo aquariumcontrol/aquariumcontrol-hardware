@@ -2,11 +2,21 @@
 Raspberry Pi (Main Control Unit)
 =================================
 
-The Raspberry Pi serves as the main control unit inside the
-:doc:`control_cabinet`. It runs the Rust control daemon
+The Raspberry Pi (:need:`HW_COMP__raspberry_pi`) serves as the main control
+unit inside the :doc:`control_cabinet`. It runs the Rust control daemon
 (``aquarium_control``), the MariaDB database, the Apache/PHP REST API, and the
 static web frontend, and connects directly to all physical sensors and the
 external relay actuator.
+
+.. figure:: images/Raspi_with_interface_board.png
+   :alt: Raspberry Pi mounted on a DIN-rail carrier inside the control cabinet with the custom sensor interface board attached and sensor, 12 V DC power, and USB cables connected
+   :width: 75%
+   :align: center
+
+   Raspberry Pi mounted on its DIN-rail carrier inside the control cabinet with
+   the custom sensor interface board stacked on the 40-pin GPIO header, showing
+   the connected sensor probe cables, 12 V DC supply input, and USB serial link
+   to the CONTROLLINO MEGA.
 
 Power Supply & Cabinet Integration
 ==================================
