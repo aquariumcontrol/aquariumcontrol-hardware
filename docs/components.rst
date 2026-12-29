@@ -13,7 +13,7 @@ sensors, and actuators documented in ``aquariumcontrol-hardware``.
    :safety: electrical
    :security: NO
    :belongs_to: FEAT__control_cabinet_hardware
-   :consists_of: HW_COMP__main_switch, HW_COMP__circuit_breaker, HW_COMP__glass_tube_fuse, HW_COMP__power_supply_12v, HW_COMP__power_socket, HW_COMP__raspberry_pi, HW_COMP__controllino
+   :consists_of: HW_COMP__main_switch, HW_COMP__circuit_breaker, HW_COMP__glass_tube_fuse, HW_COMP__power_supply_12v, HW_COMP__power_socket, HW_COMP__raspberry_pi, HW_COMP__raspi_interface_board, HW_COMP__controllino
    :version: 1
 
    DIN-rail electrical control cabinet housing the Raspberry Pi, CONTROLLINO MEGA
@@ -110,6 +110,23 @@ sensors, and actuators documented in ``aquariumcontrol-hardware``.
    API, and the static web frontend, providing I2C, 1-Wire, GPIO, SPI, USB
    serial, network, and ``bcm2835_wdt`` hardware watchdog interfaces
    (:doc:`raspberry_pi`).
+
+.. hw_comp:: Raspberry Pi Interface Board
+   :id: HW_COMP__raspi_interface_board
+   :repo: aquariumcontrol-hardware
+   :category: pcb
+   :status: valid
+   :safety: none
+   :security: NO
+   :belongs_to: FEAT__control_cabinet_hardware, HW_COMP__control_cabinet
+   :implements: INT__sensors_atlas_i2c, INT__sensors_ds18b20_1wire, INT__sensors_tank_level_gpio
+   :version: 1
+
+   Custom top-mounted Raspberry Pi HAT PCB providing 12 V DC-to-5 V DC
+   step-down power for the Raspberry Pi, embedded Atlas Scientific OEM
+   temperature, pH, and conductivity circuits with micro-BNC connectors,
+   DS18B20 temperature and tank level sensor connectors, all routed into the
+   40-pin GPIO header (:doc:`raspi_interface_board`).
 
 .. hw_comp:: CONTROLLINO MEGA Relay Actuator PLC
    :id: HW_COMP__controllino

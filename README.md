@@ -19,6 +19,7 @@ aquariumcontrol-hardware/
     ├── power_supply.rst                # 12 V DC industrial DIN-rail power supply (Mean Well NDR-120-12)
     ├── power_socket.rst                # 230 V AC DIN-rail power socket with status LED (Reltech HYDES1D)
     ├── raspberry_pi.rst                # Main control unit, hardware interfaces & watchdog
+    ├── raspi_interface_board.rst       # Custom Raspberry Pi sensor & power interface HAT board
     ├── arduino_relay_actuation.rst     # CONTROLLINO MEGA relay actuator hardware & wiring
     ├── water_level_sensor.rst          # Sump float switch hardware & electrical interface
     ├── metering_pump.rst               # Fresh-water / dosing metering pump hardware
@@ -32,6 +33,7 @@ aquariumcontrol-hardware/
     │   ├── glass_tube_fuse.rst         # Formal HW_REQ__glass_tube_fuse__* requirements
     │   ├── power_supply.rst            # Formal HW_REQ__power_supply__* requirements
     │   ├── power_socket.rst            # Formal HW_REQ__power_socket__* requirements
+    │   ├── raspi_interface_board.rst   # Formal HW_REQ__raspi_interface_board__* requirements
     │   ├── metering_pump.rst           # Formal HW_REQ__metering_pump__* requirements
     │   ├── peristaltic_pump.rst        # Formal HW_REQ__peristaltic_pump__* requirements
     │   └── ventilation_fan.rst         # Formal HW_REQ__ventilation_fan__* requirements
@@ -45,6 +47,8 @@ aquariumcontrol-hardware/
         ├── power_supply.png            # Mean Well NDR-120-12 12 V DC power supply front panel
         ├── power_socket.png            # DIN-rail 230 V AC power socket with energized status LED
         ├── Raspi_with_interface_board.png  # Raspberry Pi with mounted sensor interface board in cabinet
+        ├── raspi_interface_board_solo.png  # Assembled custom Raspberry Pi interface board photograph
+        ├── raspi_interface_board_rendered.png  # 3D CAD render of the Raspberry Pi interface board
         ├── ventilation_fan.png         # 80x80x25 mm 12 V DC axial ventilation fan photograph
         ├── WaterLevelSensorInOperation.png
         └── Metering_Pump.png

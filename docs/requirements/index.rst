@@ -16,6 +16,7 @@ Level-2 formal hardware requirements (``hw_req`` / ``HW_REQ__``) owned by
    glass_tube_fuse
    power_supply
    power_socket
+   raspi_interface_board
    metering_pump
    peristaltic_pump
    ventilation_fan

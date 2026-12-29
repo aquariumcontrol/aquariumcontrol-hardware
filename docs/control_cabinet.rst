@@ -12,6 +12,7 @@ Included Components
 -------------------
 
 * Main control unit (:doc:`raspberry_pi` / :need:`HW_COMP__raspberry_pi`)
+* Raspberry Pi interface board (:doc:`raspi_interface_board` / :need:`HW_COMP__raspi_interface_board`)
 * Relay actuation unit (:doc:`arduino_relay_actuation` / :need:`HW_COMP__controllino`)
 * Power supply 12 V DC (:doc:`power_supply` / :need:`HW_COMP__power_supply_12v`)
 * Glass tube fuses (:doc:`glass_tube_fuse` / :need:`HW_COMP__glass_tube_fuse`)

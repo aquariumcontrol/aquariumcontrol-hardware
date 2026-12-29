@@ -18,6 +18,7 @@ schematics, and assembly photographs maintained in ``aquariumcontrol-hardware``
    power_supply
    power_socket
    raspberry_pi
+   raspi_interface_board
    arduino_relay_actuation
    water_level_sensor
    metering_pump

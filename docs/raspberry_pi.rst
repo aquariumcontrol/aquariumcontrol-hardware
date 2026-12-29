@@ -22,9 +22,9 @@ Power Supply & Cabinet Integration
 ==================================
 
 * **Power path:** The control cabinet's 12 V DC power supply feeds the custom
-  sensor processing board mounted on the Raspberry Pi, which steps the 12 V DC
-  supply down to the 5 V DC required by the Raspberry Pi
-  (:doc:`control_cabinet`).
+  :doc:`raspi_interface_board` (:need:`HW_COMP__raspi_interface_board`) mounted
+  on the Raspberry Pi, which steps the 12 V DC supply down to the 5 V DC
+  required by the Raspberry Pi (:doc:`control_cabinet`).
 * **Host-to-actuator link:** A USB cable connects one Raspberry Pi USB port
   directly to the CONTROLLINO MEGA relay actuator
   (:doc:`arduino_relay_actuation`).
@@ -47,9 +47,9 @@ overlays (``/boot/firmware/config.txt``) and Linux device-group permissions
      - Interface Spec
    * - **I2C**
      - ``/dev/i2c-1`` (GPIO 2 SDA, GPIO 3 SCL; ``dtparam=i2c_arm=on``)
-     - Custom Atlas Scientific sensor carrier board: water temperature RTD
-       (default ``0x66`` / 102), pH (``0x63`` / 99), conductivity
-       (``0x64`` / 100)
+     - Embedded Atlas Scientific OEM circuits on the
+       :doc:`raspi_interface_board`: water temperature RTD (default ``0x66`` /
+       102), pH (``0x63`` / 99), conductivity (``0x64`` / 100)
      - :need:`INT__sensors_atlas_i2c`
    * - **1-Wire**
      - ``/sys/bus/w1/devices/28-*`` (default GPIO 4; ``dtoverlay=w1-gpio``)
