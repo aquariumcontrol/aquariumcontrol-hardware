@@ -13,6 +13,7 @@ Level-2 formal hardware requirements (``hw_req`` / ``HW_REQ__``) owned by
    control_cabinet
    main_switch
    circuit_breaker
+   glass_tube_fuse
    power_supply
    power_socket
    metering_pump

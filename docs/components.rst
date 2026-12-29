@@ -13,7 +13,7 @@ sensors, and actuators documented in ``aquariumcontrol-hardware``.
    :safety: electrical
    :security: NO
    :belongs_to: FEAT__control_cabinet_hardware
-   :consists_of: HW_COMP__main_switch, HW_COMP__circuit_breaker, HW_COMP__power_supply_12v, HW_COMP__power_socket, HW_COMP__raspberry_pi, HW_COMP__controllino
+   :consists_of: HW_COMP__main_switch, HW_COMP__circuit_breaker, HW_COMP__glass_tube_fuse, HW_COMP__power_supply_12v, HW_COMP__power_socket, HW_COMP__raspberry_pi, HW_COMP__controllino
    :version: 1
 
    DIN-rail electrical control cabinet housing the Raspberry Pi, CONTROLLINO MEGA
@@ -49,6 +49,21 @@ sensors, and actuators documented in ``aquariumcontrol-hardware``.
    B-characteristic, 1-pole + N) providing automatic overcurrent and
    short-circuit protection for the control cabinet's 230 V AC mains supply
    (:doc:`circuit_breaker`).
+
+.. hw_comp:: Glass Tube Fuse (5 × 20 mm Time-Lag)
+   :id: HW_COMP__glass_tube_fuse
+   :repo: aquariumcontrol-hardware
+   :category: power
+   :status: valid
+   :safety: electrical
+   :security: NO
+   :belongs_to: FEAT__control_cabinet_hardware, HW_COMP__control_cabinet
+   :version: 1
+
+   Cylindrical 5 mm × 20 mm, 250 V AC time-lag (``T``) glass tube cartridge
+   fuses (ESKA ``522.715`` 630 mA, ``522.720`` 2 A, and ``522.710`` 200 mA)
+   providing individual per-actuator overcurrent protection inside the control
+   cabinet (:doc:`glass_tube_fuse`).
 
 .. hw_comp:: 12 V DC Power Supply
    :id: HW_COMP__power_supply_12v

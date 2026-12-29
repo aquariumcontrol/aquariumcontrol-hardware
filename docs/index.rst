@@ -14,6 +14,7 @@ schematics, and assembly photographs maintained in ``aquariumcontrol-hardware``
    control_cabinet
    main_switch
    circuit_breaker
+   glass_tube_fuse
    power_supply
    power_socket
    raspberry_pi

@@ -14,7 +14,7 @@ Included Components
 * Main control unit (:doc:`raspberry_pi` / :need:`HW_COMP__raspberry_pi`)
 * Relay actuation unit (:doc:`arduino_relay_actuation` / :need:`HW_COMP__controllino`)
 * Power supply 12 V DC (:doc:`power_supply` / :need:`HW_COMP__power_supply_12v`)
-* Fuses
+* Glass tube fuses (:doc:`glass_tube_fuse` / :need:`HW_COMP__glass_tube_fuse`)
 * Circuit breaker (:doc:`circuit_breaker` / :need:`HW_COMP__circuit_breaker`)
 * Main switch (:doc:`main_switch` / :need:`HW_COMP__main_switch`)
 * External transient overvoltage protection relays for 230 V AC pumps and skimmer

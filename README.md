@@ -15,6 +15,7 @@ aquariumcontrol-hardware/
     ├── control_cabinet.rst             # Control cabinet layout, photo, schematic & requirements table
     ├── main_switch.rst                 # Main 2-pole load disconnector switch (Eaton IS-16/2)
     ├── circuit_breaker.rst             # Main 16 A miniature circuit breaker (EFAPEL 55116 1BP)
+    ├── glass_tube_fuse.rst             # 5x20 mm time-lag glass tube fuses (ESKA 522.710/715/720)
     ├── power_supply.rst                # 12 V DC industrial DIN-rail power supply (Mean Well NDR-120-12)
     ├── power_socket.rst                # 230 V AC DIN-rail power socket with status LED (Reltech HYDES1D)
     ├── raspberry_pi.rst                # Main control unit, hardware interfaces & watchdog
@@ -28,6 +29,7 @@ aquariumcontrol-hardware/
     │   ├── control_cabinet.rst         # Formal atomic HW_REQ__cabinet__* requirements
     │   ├── main_switch.rst             # Formal HW_REQ__main_switch__* requirements
     │   ├── circuit_breaker.rst         # Formal HW_REQ__circuit_breaker__* requirements
+    │   ├── glass_tube_fuse.rst         # Formal HW_REQ__glass_tube_fuse__* requirements
     │   ├── power_supply.rst            # Formal HW_REQ__power_supply__* requirements
     │   ├── power_socket.rst            # Formal HW_REQ__power_socket__* requirements
     │   ├── metering_pump.rst           # Formal HW_REQ__metering_pump__* requirements
@@ -39,6 +41,7 @@ aquariumcontrol-hardware/
         ├── control_cabinet_schematic.svg  # Exported SVG of schematics/control_cabinet.drawio
         ├── Main_switch.png             # Eaton IS-16/2 2-pole main load disconnector photograph
         ├── circuit_breaker.png         # EFAPEL 55116 1BP 16 A miniature circuit breaker photograph
+        ├── glass_tube_fuse.png         # 5x20 mm time-lag glass tube cartridge fuse photograph
         ├── power_supply.png            # Mean Well NDR-120-12 12 V DC power supply front panel
         ├── power_socket.png            # DIN-rail 230 V AC power socket with energized status LED
         ├── ventilation_fan.png         # 80x80x25 mm 12 V DC axial ventilation fan photograph
