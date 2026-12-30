@@ -122,11 +122,12 @@ sensors, and actuators documented in ``aquariumcontrol-hardware``.
    :implements: INT__sensors_atlas_i2c, INT__sensors_ds18b20_1wire, INT__sensors_tank_level_gpio
    :version: 1
 
-   Custom top-mounted Raspberry Pi HAT PCB providing 12 V DC-to-5 V DC
-   step-down power for the Raspberry Pi, embedded Atlas Scientific OEM
-   temperature, pH, and conductivity circuits with micro-BNC connectors,
-   DS18B20 temperature and tank level sensor connectors, all routed into the
-   40-pin GPIO header (:doc:`raspi_interface_board`).
+   Custom 4-layer top-mounted Raspberry Pi HAT PCB providing reverse-polarity
+   and ESD-protected 12 V DC-to-5 V DC (2.5 A) power conversion, embedded Atlas
+   Scientific OEM temperature, pH, and conductivity circuits with micro-BNC
+   connectors, DS18B20 and tank level sensor connectors, ESD-protected user I/O
+   (three buttons + WS2812B LED), and a 16-pin actuator extension header, all
+   routed into the 40-pin GPIO header (:doc:`raspi_interface_board`).
 
 .. hw_comp:: CONTROLLINO MEGA Relay Actuator PLC
    :id: HW_COMP__controllino
