@@ -2,6 +2,8 @@
 .DS_Store
 *~
 
-# Draw.io / editor backups
+# Draw.io / QElectroTech / editor backups & lock files
 *.bkp
 *.tmp
+.~*.qet.lock
+*.qet.bak
