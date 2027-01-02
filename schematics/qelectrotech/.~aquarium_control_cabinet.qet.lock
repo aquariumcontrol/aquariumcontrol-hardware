@@ -1,0 +1,15 @@
+{
+    "app": "QElectroTech 0.200.1",
+    "format": 1,
+    "heartbeat": "2027-01-02T13:54:11Z",
+    "host": "macbook-air-m5.lan",
+    "pid": 99208,
+    "scope": [
+        {
+            "kind": "project"
+        }
+    ],
+    "session": "c297af54-fe23-4a10-a38a-976ad58ee9b7",
+    "since": "2027-01-02T13:52:11Z",
+    "user": "uwe"
+}

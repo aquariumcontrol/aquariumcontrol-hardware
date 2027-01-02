@@ -8,11 +8,15 @@ the **AquariumControl** saltwater aquarium automation system.
 ```text
 aquariumcontrol-hardware/
 ├── schematics/
-│   └── control_cabinet.drawio          # Editable draw.io electrical schematic source
+│   ├── control_cabinet.drawio          # Editable draw.io electrical schematic source
+│   └── qelectrotech/
+│       ├── aquarium_control_cabinet.qet  # Editable 4-folio QElectroTech (0.200.1) wiring diagram
+│       └── generate_qet.py               # Reproducible Python generator for the QET project
 └── docs/                               # Pure Sphinx-Needs RST docs (synced by aquariumcontrol-doc)
     ├── index.rst                       # Hardware Documentation overview
     ├── components.rst                  # Formal HW_COMP__* hardware component registry
     ├── control_cabinet.rst             # Control cabinet layout, photo, schematic & requirements table
+    ├── wiring_diagram.rst              # QElectroTech 4-folio wiring diagram, assumptions & pinout tables
     ├── main_switch.rst                 # Main 2-pole load disconnector switch (Eaton IS-16/2)
     ├── circuit_breaker.rst             # Main 16 A miniature circuit breaker (EFAPEL 55116 1BP)
     ├── glass_tube_fuse.rst             # 5x20 mm time-lag glass tube fuses (ESKA 522.710/715/720)
@@ -41,6 +45,10 @@ aquariumcontrol-hardware/
     └── images/
         ├── ControlCabinet.png          # Assembled control cabinet photograph
         ├── control_cabinet_schematic.svg  # Exported SVG of schematics/control_cabinet.drawio
+        ├── qet_folio_01_power.png      # Exported QElectroTech Folio 1 (Power Supply & Distribution)
+        ├── qet_folio_02_ac_actuators.png  # Exported QElectroTech Folio 2 (230 V AC Actuators & K1-K5)
+        ├── qet_folio_03_dc_actuators.png  # Exported QElectroTech Folio 3 (12 V DC Actuators & X1)
+        ├── qet_folio_04_control_sensors.png  # Exported QElectroTech Folio 4 (RPi HAT & Sensors)
         ├── Main_switch.png             # Eaton IS-16/2 2-pole main load disconnector photograph
         ├── circuit_breaker.png         # EFAPEL 55116 1BP 16 A miniature circuit breaker photograph
         ├── glass_tube_fuse.png         # 5x20 mm time-lag glass tube cartridge fuse photograph
@@ -55,6 +63,17 @@ aquariumcontrol-hardware/
 ```
 
 ## Editing Schematics
+
+### QElectroTech (Multi-Folio IEC 60617 Wiring Diagram)
+
+1. Open `schematics/qelectrotech/aquarium_control_cabinet.qet` directly in
+   [QElectroTech](https://qelectrotech.org/) (all IEC 60617 and custom symbols
+   are embedded inside the file).
+2. After editing, re-export the 4 folios as PNG (`--export-png`) into
+   `docs/images/qet_folio_*.png` (or regenerate via
+   `schematics/qelectrotech/generate_qet.py`).
+
+### draw.io
 
 1. Open `schematics/control_cabinet.drawio` in [draw.io](https://app.diagrams.net/)
    (desktop app or browser).

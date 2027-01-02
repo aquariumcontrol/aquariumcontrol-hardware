@@ -12,6 +12,7 @@ schematics, and assembly photographs maintained in ``aquariumcontrol-hardware``
 
    components
    control_cabinet
+   wiring_diagram
    main_switch
    circuit_breaker
    glass_tube_fuse

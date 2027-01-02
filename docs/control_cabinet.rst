@@ -45,6 +45,12 @@ The wiring diagram below is exported from the editable draw.io source file
    Electrical schematic of the AquariumControl control cabinet
    (``schematics/control_cabinet.drawio``).
 
+For the multi-folio IEC 60617 QElectroTech wiring diagram
+(``schematics/qelectrotech/aquarium_control_cabinet.qet``), complete fuse
+designator table (``F1``–``F14``), wire gauges/colors, protection relay
+specifications, DIN-rail terminal assignments, and documented engineering
+assumptions, see :doc:`wiring_diagram`.
+
 Formal Requirements
 -------------------
 
